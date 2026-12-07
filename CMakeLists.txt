@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(wpgma LANGUAGES CXX)
+add_executable(wpgma src/main.cpp src/wpgma.cpp)
+target_compile_features(wpgma PRIVATE cxx_std_17)
+target_include_directories(wpgma PRIVATE include)
