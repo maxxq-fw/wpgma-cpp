@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(wpgma LANGUAGES CXX)
-add_executable(wpgma src/main.cpp src/wpgma.cpp)
+add_executable(wpgma src/main.cpp src/wpgma.cpp src/input.cpp src/recommend.cpp)
 target_compile_features(wpgma PRIVATE cxx_std_17)
 target_include_directories(wpgma PRIVATE include)
+set_target_properties(wpgma PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/$<CONFIG>")
